@@ -139,7 +139,7 @@
             "open_issues": 318,
             "owner": "jcjohnson",
             "repo": "neural-style",
-            "stars": 18267,
+            "stars": 18268,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:52.420Z"
@@ -160,7 +160,7 @@
             "open_issues": 112,
             "owner": "lengstrom",
             "repo": "fast-style-transfer",
-            "stars": 10953,
+            "stars": 10954,
             "topics": [
               "deep-learning",
               "neural-networks",
@@ -287,7 +287,7 @@
             "open_issues": 21,
             "owner": "junyanz",
             "repo": "BicycleGAN",
-            "stars": 1517,
+            "stars": 1516,
             "topics": [
               "deep-learning",
               "gans",
@@ -774,7 +774,7 @@
             "open_issues": 54,
             "owner": "lllyasviel",
             "repo": "style2paints",
-            "stars": 18142,
+            "stars": 18141,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:52.420Z"
@@ -841,7 +841,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:46:07.353Z",
+    "last_updated": "2026-11-28T22:15:23.204Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome neural network-based art resources.",
