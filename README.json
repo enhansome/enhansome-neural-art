@@ -55,7 +55,7 @@
             "open_issues": 32,
             "owner": "junyanz",
             "repo": "interactive-deep-colorization",
-            "stars": 2694,
+            "stars": 2692,
             "topics": [
               "automatic-colorization",
               "caffe",
@@ -139,7 +139,7 @@
             "open_issues": 318,
             "owner": "jcjohnson",
             "repo": "neural-style",
-            "stars": 18268,
+            "stars": 18267,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:52.420Z"
@@ -207,7 +207,7 @@
             "open_issues": 15,
             "owner": "xunhuang1995",
             "repo": "AdaIN-style",
-            "stars": 1571,
+            "stars": 1572,
             "topics": [
               "deep-learning",
               "generative-art",
@@ -362,7 +362,7 @@
             "open_issues": 154,
             "owner": "nagadomi",
             "repo": "waifu2x",
-            "stars": 28238,
+            "stars": 28237,
             "topics": [
               "super-resolution",
               "torch",
@@ -801,7 +801,7 @@
             "open_issues": 70,
             "owner": "DmitryUlyanov",
             "repo": "deep-image-prior",
-            "stars": 8095,
+            "stars": 8094,
             "topics": []
           },
           "first_seen": "2026-08-29T00:09:52.420Z"
@@ -841,7 +841,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:12:38.640Z",
+    "last_updated": "2026-12-02T13:17:11.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome neural network-based art resources.",
